@@ -1,0 +1,7 @@
+Dataset: Retail Sales Dataset
+Source: https://www.kaggle.com/datasets/ankurzing/salesdata
+Contains columns for Date, Region, Manager, Product, Quantity, UnitCost, and UnitPrice.
+Data Storage: MySQL
+Data Cleaning: SQL Commands
+Data Analysis: SQL Queries
+Execution Platform: MySQL Command Line Client
